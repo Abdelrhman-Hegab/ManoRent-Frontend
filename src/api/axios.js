@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-    baseURL: 'http://localhost:5001/api', // تأكد إن ده بورت السيرفر بتاعك
+    baseURL: "https://manorent-backend-production.up.railway.app/api", // تأكد إن ده بورت السيرفر بتاعك
 });
 
 // إضافة الـ Token تلقائياً في كل Request لو موجود
